@@ -2,6 +2,24 @@
 # Change Log for q3c-util
 
 
+# [0.8.0.2.347ca94](https://github.com/davidsowerby/q3c-util/tree/0.8.0.2.347ca94) (2017-08-07)
+
+## Summary
+
+- Test added for DefaultClassNameUtils.  New test package in src/main with test helpers
+
+
+## Issues closed
+   None
+
+## Detail
+
+Test added for DefaultClassNameUtils.  New test package in src/main with test helpers
+
+
+---
+---
+
 # [0.8.0.1.ef66334](https://github.com/davidsowerby/q3c-util/tree/0.8.0.1.ef66334) (2017-08-06)
 
 ## Summary
