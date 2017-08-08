@@ -2,6 +2,24 @@
 # Change Log for q3c-util
 
 
+# [0.9.0.0.8a43ae4](https://github.com/davidsowerby/q3c-util/tree/0.9.0.0.8a43ae4) (2017-08-08)
+
+## Summary
+
+- DataConverter renamed DataItemConverter.  UtilModule added
+
+
+## Issues closed
+   None
+
+## Detail
+
+DataConverter renamed DataItemConverter.  UtilModule added
+
+
+---
+---
+
 # [0.8.1.0.c5ea61b](https://github.com/davidsowerby/q3c-util/tree/0.8.1.0.c5ea61b) (2017-08-07)
 
 ## Summary
