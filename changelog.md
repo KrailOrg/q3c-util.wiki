@@ -2,6 +2,24 @@
 # Change Log for q3c-util
 
 
+# [0.8.1.0.c5ea61b](https://github.com/davidsowerby/q3c-util/tree/0.8.1.0.c5ea61b) (2017-08-07)
+
+## Summary
+
+- Moved data converts in from Krail core
+
+
+## Issues closed
+   None
+
+## Detail
+
+Moved data converts in from Krail core
+
+
+---
+---
+
 # [0.8.0.2.347ca94](https://github.com/davidsowerby/q3c-util/tree/0.8.0.2.347ca94) (2017-08-07)
 
 ## Summary
