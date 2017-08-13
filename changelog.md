@@ -2,6 +2,42 @@
 # Change Log for q3c-util
 
 
+# [0.11.0.0.f2dc3c6](https://github.com/davidsowerby/q3c-util/tree/0.11.0.0.f2dc3c6) (2017-08-13)
+
+## Summary
+
+- Old MessageFormat moved in for completeness
+- MessageFormat2 added, DefaultNodeModifierTest transferred from core
+- Removed all @Nonnull and @Nullable annotations
+- AnnotationListTest moved from core
+
+
+## Issues closed
+   None
+
+## Detail
+
+Old MessageFormat moved in for completeness
+
+
+---
+
+MessageFormat2 added, DefaultNodeModifierTest transferred from core
+
+
+---
+
+Removed all @Nonnull and @Nullable annotations
+
+
+---
+
+AnnotationListTest moved from core
+
+
+---
+---
+
 # [0.10.0.0.26c6741](https://github.com/davidsowerby/q3c-util/tree/0.10.0.0.26c6741) (2017-08-08)
 
 ## Summary
