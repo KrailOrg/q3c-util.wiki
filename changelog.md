@@ -2,6 +2,24 @@
 # Change Log for q3c-util
 
 
+# [0.10.0.0.26c6741](https://github.com/davidsowerby/q3c-util/tree/0.10.0.0.26c6741) (2017-08-08)
+
+## Summary
+
+- DataConverter moved in from Krail.  AnnotationListConverter implements DataItemConverter
+
+
+## Issues closed
+   None
+
+## Detail
+
+DataConverter moved in from Krail.  AnnotationListConverter implements DataItemConverter
+
+
+---
+---
+
 # [0.9.0.0.8a43ae4](https://github.com/davidsowerby/q3c-util/tree/0.9.0.0.8a43ae4) (2017-08-08)
 
 ## Summary
