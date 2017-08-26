@@ -2,6 +2,24 @@
 # Change Log for q3c-util
 
 
+# [0.13.0.0.73834ee](https://github.com/davidsowerby/q3c-util/tree/0.13.0.0.73834ee) (2017-08-26)
+
+## Summary
+
+- VersionNumber added
+
+
+## Issues closed
+   None
+
+## Detail
+
+VersionNumber added
+
+
+---
+---
+
 # [0.12.0.0.6b76839](https://github.com/davidsowerby/q3c-util/tree/0.12.0.0.6b76839) (2017-08-13)
 
 ## Summary
