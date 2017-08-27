@@ -2,6 +2,24 @@
 # Change Log for q3c-util
 
 
+# [0.13.1.1](https://github.com/davidsowerby/q3c-util/tree/0.13.1.1) (2017-08-27)
+
+## Summary
+
+- Updated KayTee plugin
+
+
+## Issues closed
+   None
+
+## Detail
+
+Updated KayTee plugin
+
+
+---
+---
+
 # [0.13.1.0](https://github.com/davidsowerby/q3c-util/tree/0.13.1.0) (2017-08-26)
 
 ## Summary
