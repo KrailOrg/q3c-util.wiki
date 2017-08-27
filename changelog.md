@@ -2,6 +2,30 @@
 # Change Log for q3c-util
 
 
+# [0.13.1.0](https://github.com/davidsowerby/q3c-util/tree/0.13.1.0) (2017-08-26)
+
+## Summary
+
+- Use revised configuration for KayTee version
+- Check revised version numbering style
+
+
+## Issues closed
+   None
+
+## Detail
+
+Use revised configuration for KayTee version
+
+
+---
+
+Check revised version numbering style
+
+
+---
+---
+
 # [0.13.0.0.73834ee](https://github.com/davidsowerby/q3c-util/tree/0.13.0.0.73834ee) (2017-08-26)
 
 ## Summary
