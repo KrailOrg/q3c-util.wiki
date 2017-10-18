@@ -2,6 +2,48 @@
 # Change Log for q3c-util
 
 
+# [0.13.1.3](https://github.com/davidsowerby/q3c-util/tree/) (2017-10-18)
+
+## Summary
+
+- Updated kaytee-plugin and Kotlin
+
+
+## Issues closed
+   None
+
+## Detail
+
+Updated kaytee-plugin and Kotlin
+
+
+---
+---
+
+# [0.13.1.2](https://github.com/davidsowerby/q3c-util/tree/0.13.1.2) (2017-08-27)
+
+## Summary
+
+- Corrected version number
+- Fixes to KayTee plugin
+
+
+## Issues closed
+   None
+
+## Detail
+
+Corrected version number
+
+
+---
+
+Fixes to KayTee plugin
+
+
+---
+---
+
 # [0.13.1.1](https://github.com/davidsowerby/q3c-util/tree/0.13.1.1) (2017-08-27)
 
 ## Summary
@@ -166,53 +208,6 @@ DataConverter renamed DataItemConverter.  UtilModule added
 
 Moved data converts in from Krail core
 
-
----
----
-
-# [0.8.0.2.347ca94](https://github.com/davidsowerby/q3c-util/tree/0.8.0.2.347ca94) (2017-08-07)
-
-## Summary
-
-- Test added for DefaultClassNameUtils.  New test package in src/main with test helpers
-
-
-## Issues closed
-   None
-
-## Detail
-
-Test added for DefaultClassNameUtils.  New test package in src/main with test helpers
-
-
----
----
-
-# [0.8.0.1.ef66334](https://github.com/davidsowerby/q3c-util/tree/0.8.0.1.ef66334) (2017-08-06)
-
-## Summary
-
-- Inhibit generation of changelog, as this is new project
-- Initial export from Krail
-- Initial commit
-
-
-## Issues closed
-   None
-
-## Detail
-
-Inhibit generation of changelog, as this is new project
-
-
----
-
-Initial export from Krail
-
-
----
-
-Initial commit
 
 ---
 ---
