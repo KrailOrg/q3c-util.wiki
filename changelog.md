@@ -2,7 +2,25 @@
 # Change Log for q3c-util
 
 
-# [0.13.1.3](https://github.com/davidsowerby/q3c-util/tree/) (2017-10-18)
+# [0.13.2.0](https://github.com/davidsowerby/q3c-util/tree/) (2018-03-26)
+
+## Summary
+
+- Made MessageFormat2 Serializable.  Updated Kotlin, and create Gradle wrapper
+
+
+## Issues closed
+   None
+
+## Detail
+
+Made MessageFormat2 Serializable.  Updated Kotlin, and create Gradle wrapper
+
+
+---
+---
+
+# [0.13.1.3](https://github.com/davidsowerby/q3c-util/tree/0.13.1.3) (2017-10-18)
 
 ## Summary
 
@@ -189,24 +207,6 @@ DataConverter moved in from Krail.  AnnotationListConverter implements DataItemC
 ## Detail
 
 DataConverter renamed DataItemConverter.  UtilModule added
-
-
----
----
-
-# [0.8.1.0.c5ea61b](https://github.com/davidsowerby/q3c-util/tree/0.8.1.0.c5ea61b) (2017-08-07)
-
-## Summary
-
-- Moved data converts in from Krail core
-
-
-## Issues closed
-   None
-
-## Detail
-
-Moved data converts in from Krail core
 
 
 ---
