@@ -2,7 +2,25 @@
 # Change Log for q3c-util
 
 
-# [0.13.2.0](https://github.com/davidsowerby/q3c-util/tree/) (2018-03-26)
+# [1.0.0.0](https://github.com/davidsowerby/q3c-util/tree/) (2018-03-26)
+
+## Summary
+
+- Migrated in SerializationSupport and InjectorLocator.  Tests for it remain in krail-kotlin, see [10](https://github.com/davidsowerby/q3c-util/issues/10)
+
+
+## Issues closed
+   None
+
+## Detail
+
+Migrated in SerializationSupport and InjectorLocator.  Tests for it remain in krail-kotlin, see [10](https://github.com/davidsowerby/q3c-util/issues/10)
+
+
+---
+---
+
+# [0.13.2.0](https://github.com/davidsowerby/q3c-util/tree/0.13.2.0) (2018-03-26)
 
 ## Summary
 
@@ -189,24 +207,6 @@ AnnotationListTest moved from core
 ## Detail
 
 DataConverter moved in from Krail.  AnnotationListConverter implements DataItemConverter
-
-
----
----
-
-# [0.9.0.0.8a43ae4](https://github.com/davidsowerby/q3c-util/tree/0.9.0.0.8a43ae4) (2017-08-08)
-
-## Summary
-
-- DataConverter renamed DataItemConverter.  UtilModule added
-
-
-## Issues closed
-   None
-
-## Detail
-
-DataConverter renamed DataItemConverter.  UtilModule added
 
 
 ---
