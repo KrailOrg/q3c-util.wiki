@@ -2,7 +2,25 @@
 # Change Log for q3c-util
 
 
-# [1.0.0.0](https://github.com/davidsowerby/q3c-util/tree/) (2018-03-26)
+# [1.1.0.0](https://github.com/davidsowerby/q3c-util/tree/) (2018-04-03)
+
+## Summary
+
+- Appropriate classes made Serializable
+
+
+## Issues closed
+   None
+
+## Detail
+
+Appropriate classes made Serializable
+
+
+---
+---
+
+# [1.0.0.0](https://github.com/davidsowerby/q3c-util/tree/1.0.0.0) (2018-03-26)
 
 ## Summary
 
@@ -189,24 +207,6 @@ Removed all @Nonnull and @Nullable annotations
 ---
 
 AnnotationListTest moved from core
-
-
----
----
-
-# [0.10.0.0.26c6741](https://github.com/davidsowerby/q3c-util/tree/0.10.0.0.26c6741) (2017-08-08)
-
-## Summary
-
-- DataConverter moved in from Krail.  AnnotationListConverter implements DataItemConverter
-
-
-## Issues closed
-   None
-
-## Detail
-
-DataConverter moved in from Krail.  AnnotationListConverter implements DataItemConverter
 
 
 ---
