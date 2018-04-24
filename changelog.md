@@ -2,7 +2,29 @@
 # Change Log for q3c-util
 
 
-# [1.1.0.0](https://github.com/davidsowerby/q3c-util/tree/) (2018-04-03)
+# [1.2.0.0](https://github.com/davidsowerby/q3c-util/tree/) (2018-04-24)
+
+## Summary
+
+- Updated Kotlin.  Fix [11](https://github.com/KrailOrg/q3c-util/issues/11) getInjector() added to SerializationSupport
+
+
+## Issues closed
+
+### Enhancements
+- [11](https://github.com/KrailOrg/q3c-util/issues/11) Make injector available from SerializationSupport
+ 
+
+
+## Detail
+
+Updated Kotlin.  Fix [11](https://github.com/KrailOrg/q3c-util/issues/11) getInjector() added to SerializationSupport
+
+
+---
+---
+
+# [1.1.0.0](https://github.com/davidsowerby/q3c-util/tree/1.1.0.0) (2018-04-03)
 
 ## Summary
 
@@ -24,7 +46,7 @@ Appropriate classes made Serializable
 
 ## Summary
 
-- Migrated in SerializationSupport and InjectorLocator.  Tests for it remain in krail-kotlin, see [10](https://github.com/davidsowerby/q3c-util/issues/10)
+- Migrated in SerializationSupport and InjectorLocator.  Tests for it remain in krail-kotlin, see [10](https://github.com/KrailOrg/q3c-util/issues/10)
 
 
 ## Issues closed
@@ -32,7 +54,7 @@ Appropriate classes made Serializable
 
 ## Detail
 
-Migrated in SerializationSupport and InjectorLocator.  Tests for it remain in krail-kotlin, see [10](https://github.com/davidsowerby/q3c-util/issues/10)
+Migrated in SerializationSupport and InjectorLocator.  Tests for it remain in krail-kotlin, see [10](https://github.com/KrailOrg/q3c-util/issues/10)
 
 
 ---
@@ -171,42 +193,6 @@ VersionNumber added
 ## Detail
 
 DataList added
-
-
----
----
-
-# [0.11.0.0.f2dc3c6](https://github.com/davidsowerby/q3c-util/tree/0.11.0.0.f2dc3c6) (2017-08-13)
-
-## Summary
-
-- Old MessageFormat moved in for completeness
-- MessageFormat2 added, DefaultNodeModifierTest transferred from core
-- Removed all @Nonnull and @Nullable annotations
-- AnnotationListTest moved from core
-
-
-## Issues closed
-   None
-
-## Detail
-
-Old MessageFormat moved in for completeness
-
-
----
-
-MessageFormat2 added, DefaultNodeModifierTest transferred from core
-
-
----
-
-Removed all @Nonnull and @Nullable annotations
-
-
----
-
-AnnotationListTest moved from core
 
 
 ---
