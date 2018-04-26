@@ -2,7 +2,29 @@
 # Change Log for q3c-util
 
 
-# [1.2.0.0](https://github.com/davidsowerby/q3c-util/tree/) (2018-04-24)
+# [1.3.0.0](https://github.com/davidsowerby/q3c-util/tree/) (2018-04-26)
+
+## Summary
+
+- Fix [689](https://github.com/KrailOrg/krail/issues/689) Added GuiceKeyProxy
+
+
+## Issues closed
+
+### Tasks
+- [689](https://github.com/KrailOrg/krail/issues/689) Move GuiceKeyProxy to utils
+ 
+
+
+## Detail
+
+Fix [689](https://github.com/KrailOrg/krail/issues/689) Added GuiceKeyProxy
+
+
+---
+---
+
+# [1.2.0.0](https://github.com/davidsowerby/q3c-util/tree/1.2.0.0) (2018-04-24)
 
 ## Summary
 
@@ -175,24 +197,6 @@ Check revised version numbering style
 ## Detail
 
 VersionNumber added
-
-
----
----
-
-# [0.12.0.0.6b76839](https://github.com/davidsowerby/q3c-util/tree/0.12.0.0.6b76839) (2017-08-13)
-
-## Summary
-
-- DataList added
-
-
-## Issues closed
-   None
-
-## Detail
-
-DataList added
 
 
 ---
